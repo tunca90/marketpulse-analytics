@@ -17,12 +17,14 @@ No raw records have been deleted or altered yet.
 
 ## Dataset
 
-[UCI Online Retail](https://archive.ics.uci.edu/dataset/352/online-retail), Daqing Chen, DOI: [10.24432/C5BW33](https://doi.org/10.24432/C5BW33).
+Chen, D. (2015). [Online Retail](https://archive.ics.uci.edu/dataset/352/online-retail) [Dataset]. UCI Machine Learning Repository. DOI: [10.24432/C5BW33](https://doi.org/10.24432/C5BW33).
 
 - Real transactions from a UK-based online retailer, December 2010–December 2011.
 - 541,909 raw line-item records and 8 columns.
 - Prices are in GBP.
-- Dataset licence: CC BY 4.0. The dataset is not included in this repository.
+- Dataset licence: [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). The original dataset is not included in this repository.
+- The published CSV reports are derived aggregates calculated from the original dataset by this project, not original transaction-level records. They are attributed to the source above.
+- No affiliation with the original retailer or Beiersdorf is implied.
 
 ## Initial data-quality findings
 
@@ -58,7 +60,7 @@ marketpulse-analytics/
     └── country_distribution.csv
 ```
 
-The raw dataset and virtual environment are excluded from Git.
+The raw dataset and virtual environment are excluded from Git. Keep transaction-level records, including customer and invoice identifiers, local; publish aggregate analytics rather than individual records.
 
 ## Run locally
 
