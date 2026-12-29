@@ -1,0 +1,9 @@
+Metric,Count,Percentage
+Total rows,541909,100.0
+Duplicate rows,5268,0.97
+Negative quantities,10624,1.96
+Zero quantities,0,0.0
+Negative prices,2,0.0
+Zero prices,2515,0.46
+Cancellation records,9288,1.71
+Other negative records,1336,0.25
