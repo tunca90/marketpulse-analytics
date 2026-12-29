@@ -1,10 +1,10 @@
 # MarketPulse Analytics
 
-A hands-on Python eCommerce analytics project built around real retail transaction data. The goal is to develop a reproducible pipeline for data quality assessment, data harmonization, international sales analysis, KPI calculation, and automated reporting.
+MarketPulse Analytics is a Python-based eCommerce analytics project designed to turn real retail transaction data into reproducible data quality assessments, market insights, and automated reports. The project is being developed into a pipeline for data harmonization, sales KPI calculation, and visualization.
 
-**Status:** Work in progress — Day 02 complete (exploratory data analysis and data quality reporting). Cleaning and sales KPI calculations are planned next.
+**Status:** In development. Exploratory data analysis, data quality assessment, and CSV reporting are implemented. Data cleaning, harmonization, and sales KPI analysis are planned next.
 
-## What works today
+## Implemented features
 
 - Load and inspect the original Excel dataset with pandas.
 - Measure missing values and exact duplicate rows.
@@ -91,13 +91,13 @@ Run the commands from the project root. The scripts print the initial findings a
 
 ## Roadmap
 
-- [x] Day 01: Python environment, ingestion, initial inspection
-- [x] Day 02: Exploratory analysis, data quality checks, CSV reporting
-- [ ] Day 03: Data cleaning and harmonization
-- [ ] Day 04: KPI calculation and market analysis
-- [ ] Day 05: Data visualization
-- [ ] Day 06: Automation, validation, and testing
-- [ ] Day 07: Documentation and reproducible delivery
+- [x] Python environment, ingestion, initial inspection
+- [x] Exploratory analysis, data quality checks, CSV reporting
+- [ ] Data cleaning and harmonization
+- [ ] KPI calculation and market analysis
+- [ ] Data visualization
+- [ ] Automation, validation, and testing
+- [ ] Documentation and reproducible delivery
 
 ## Author
 
