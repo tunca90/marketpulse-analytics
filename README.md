@@ -24,7 +24,6 @@ Chen, D. (2015). [Online Retail](https://archive.ics.uci.edu/dataset/352/online-
 - Prices are in GBP.
 - Dataset licence: [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). The original dataset is not included in this repository.
 - The published CSV reports are derived aggregates calculated from the original dataset by this project, not original transaction-level records. They are attributed to the source above.
-- No affiliation with the original retailer or Beiersdorf is implied.
 
 ## Initial data-quality findings
 
