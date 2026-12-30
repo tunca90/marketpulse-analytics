@@ -7,3 +7,5 @@ __pycache__/
 *.save
 data/raw/
 data/processed/
+# Private learning notes
+/*.pdf

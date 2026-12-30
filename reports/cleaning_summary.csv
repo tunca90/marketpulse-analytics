@@ -1,0 +1,4 @@
+Metric,Before,After
+Total rows,541909,536641
+Duplicate rows,5268,0
+Missing customer IDs,135080,135037
